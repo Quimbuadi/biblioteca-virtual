@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil - BooksUniverse</title>
+  <link rel="stylesheet" href="./assets/css/perfil.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo"><a href="./index.html" style="text-decoration: none; color: white;">BOOKS<span>UNIVERSE 📖</span></a></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#" class="active">Meu perfil</a>
+      <a href="#" id="btn-logout-nav" class="sair">Sair</a>
+    </nav>
+  </header>
+
+  <main class="page">
+
+    <div class="card perfil-card">
+      <div class="perfil-header">
+        <div class="avatar"><i class="fas fa-user-circle"></i></div>
+        <h2 id="perfil-nome">Carregando...</h2>
+        <span id="badge-tipo" class="badge">Utilizador</span>
+      </div>
+
+      <div class="info-list">
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <label>E-mail</label>
+            <p id="perfil-email">---</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <label>Telefone</label>
+            <p id="perfil-telefone">---</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-id-badge"></i>
+          <div>
+            <label>ID do utilizador</label>
+            <p id="perfil-id">#000</p>
+          </div>
+        </div>
+      </div>
+
+      <button id="btn-logout" class="btn-sair">Encerrar sessão</button>
+    </div>
+
+    <div class="card emprestados">
+      <h2>Livros emprestados</h2>
+      <!-- lista de empréstimos vai aqui -->
+       
+    </div>
+
+
+
+  </main>
+    <!--Dialog ou entao modal para ler livros-->
+    <div class="overlay" id="overlay-leitura">
+        <div class="dialog-leitura">
+            <div class="dialog-header">
+                <span id="titulo-livro">Titulo do livro</span>
+                <button id="btn-fechar-iframe">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <iframe src="" frameborder="0" id="iframe-livro">
+
+            </iframe>
+        </div>
+    </div>
+  <script src="./assets/js/perfil.js"></script>
+</body>
+</html>
